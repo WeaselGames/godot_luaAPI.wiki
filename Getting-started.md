@@ -1,5 +1,12 @@
-# Getting Started
-The first thing you will need to do is obtain a copy of the editor built with this module. Currently there is no pre-built binaries for the v2 alpha. This means you will need to compile the Godot engine from source. But don't worry, it is not too difficult of a process.
+The first thing you will need to do is obtain a copy of the editor built with this module. You can either compile from source your self or download one of the nightly builds
+
+## Nightly Builds
+- [🐧 Linux Editor](https://nightly.link/Trey2k/lua/workflows/linux/main/linux-editor.zip)
+- [🐧 Linux Templates](https://nightly.link/Trey2k/lua/workflows/linux/main/linux-template64-release.zip)
+- [🎨 Windows Editor](https://nightly.link/Trey2k/lua/workflows/windows/main/windows-editor.zip)
+- [🎨 Windows Templates](https://nightly.link/Trey2k/lua/workflows/windows/main/windows-template.zip)
+- [🍎 MacOS Editor](https://nightly.link/Trey2k/lua/workflows/macos/main/macos-editor.zip)
+- [🍎 MacOS Templates](https://nightly.link/Trey2k/lua/workflows/macos/main/macos-template.zip)
 
 ## Compiling from source
 
