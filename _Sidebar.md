@@ -10,7 +10,7 @@
 - [set_error_handler(Callable)](https://github.com/Trey2k/lua/wiki/Methods#set_error_handlercallable)
 - [push_variant(Variant, String)](https://github.com/Trey2k/lua/wiki/Methods#push_variantvariant-string)
 - [expose_function(Callable, String)](https://github.com/Trey2k/lua/wiki/Methods#expose_functioncallable-string)
-- [lua_function_exists(String)](https://github.com/Trey2k/lua/wiki/Methods#lua_function_existsstring)
+- [function_exists(String)](https://github.com/Trey2k/lua/wiki/Methods#function_existsstring)
 - [call_function(String, Array)](https://github.com/Trey2k/lua/wiki/Methods#call_functionstring-array)
 - [bind_libs(Array)](https://github.com/Trey2k/lua/wiki/Methods#bind_libsarray)
 - [expose_constructor(Object*, String)](https://github.com/Trey2k/lua/wiki/Methods#expose_constructorobject-string)
