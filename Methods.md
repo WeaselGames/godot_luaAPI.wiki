@@ -56,26 +56,8 @@ func _ready():
 	lua.do_string("print(str)")
 ```
 
-## expose_function(Callable, String)
-expose_function() will expose a global function to lua with the name passed as value number 2. Currently only supports 1 return value and 5 arguments. Return type can be a Variant or Object.
-### Example:
-```gdscript
-extends Node2D
-
-var lua: Lua
-
-func luaAdd(a, b):
-	return a + b
-
-func _ready():
-	lua = Lua.new()
-	lua.expose_function(luaAdd, "add")
-	lua.expose_function(func(a, b): return a+b, "addLamda")
-	lua.do_string("print(add(2, 4), addLamda(3,3))")
-```
-
-## lua_function_exists(String)
-lua_function_exists() will return true if a lua function is defined with the given name.
+## function_exists(String)
+function_exists() will return true if a lua function is defined with the given name.
 ### Example:
 ```gdscript
 extends Node2D
