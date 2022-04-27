@@ -57,6 +57,7 @@ func _ready():
 ```
 
 ## function_exists(String)
+---------------
 function_exists() will return true if a lua function is defined with the given name.
 ### Example:
 ```gdscript
@@ -110,7 +111,7 @@ func _ready():
 	lua.bind_libs(["base", "table", "string"])
 ```
 
-## expose_constructor(Object*, String)
+## expose_constructor(Object, String)
 expose_constructor() will take any Object that has a 'new' method and expose it to lua with the given name. This allows lua to "own" the Object.
 ### Example:
 ```gdscript
