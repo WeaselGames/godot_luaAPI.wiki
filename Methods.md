@@ -1,5 +1,5 @@
 ## do_string(String)
-do_string() will load a string into the lua state. But will not execute it. call the top of the lua stack using pcall (Protected Call).
+do_string() will load a string into the lua state but will not execute it. call the top of the lua stack using pcall (Protected Call).
 ### Example:
 ```gdscript
 extends Node2D
