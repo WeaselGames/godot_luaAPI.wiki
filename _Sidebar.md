@@ -21,8 +21,8 @@
 
 ### Classes
 
-- [Lua (Class)](../Lua-(Class))
-- [LuaError](../LuaError)
+- [Lua (Class)](../wiki/Lua-(Class))
+- [LuaError](../wiki/LuaError)
 
 
 
