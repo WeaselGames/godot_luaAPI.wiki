@@ -1,4 +1,4 @@
-The first thing you will need to do is obtain a copy of the editor built with this module. You can either compile from source your self or download one of the nightly builds.
+The first thing you will need to do is obtain a copy of the editor built with this module. You can either compile from source yourself or download one of the nightly builds.
 
 ## Nightly Builds
 - [🐧 Linux Editor](https://nightly.link/WeaselGames/godot_luaAPI/workflows/linux/main/linux-editor.zip)
