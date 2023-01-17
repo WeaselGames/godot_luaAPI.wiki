@@ -23,7 +23,7 @@
 
 - [LuaAPI](../wiki/LuaAPI)
 - [LuaError](../wiki/LuaError)
-
+- [LuaThread](../wiki/LuaThread)
 
 
 </details>
