@@ -20,7 +20,7 @@ _void_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -45,7 +45,7 @@ _Variant_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -71,7 +71,7 @@ _LuaError_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -93,7 +93,7 @@ _LuaError_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -114,7 +114,7 @@ _LuaError_
 ### Examples
 ```gdscript 
 extends Node2D
-var lua: Lua
+var lua: LuaAPI
 class Player:
 	var pos = Vector2(0, 0)
 	#If lua_funcs is not defined or returns an empty array, all class methods will be available in Lua.
@@ -158,7 +158,7 @@ _bool_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -185,7 +185,7 @@ _Variant_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 
 func _ready():
 	lua = LuaAPI.new()
@@ -212,7 +212,7 @@ _LuaError_
 ```gdscript 
 extends Node2D
 
-var lua: Lua
+var lua: LuaAPI
 var test = "Hello lua!"
 
 func _ready():
