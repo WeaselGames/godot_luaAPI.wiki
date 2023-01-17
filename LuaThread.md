@@ -27,10 +27,12 @@ _void_
 
 ## load_file _[LuaError](./LuaError)_
 Loads a file by its **absolute path** into the thread's state.
+
+You might experience issues when loading a file in the "res://" directory after the game has been exported. In this case, it is recommended to load the file's contents as a string and use the load_string method instead.
 ### Parameters
 | Parameters | Description |
 | --- | --- |
-| filePath: `String` | **Absolute** path to the file. |
+| filePath: `String` | path to the file. |
 
 ### Returns
 _[LuaError](./LuaError)_
