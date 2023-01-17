@@ -21,7 +21,7 @@
 
 ### Classes
 
-- [Lua (Class)](../wiki/Lua-(Class))
+- [LuaAPI](../wiki/LuaAPI)
 - [LuaError](../wiki/LuaError)
 
 
