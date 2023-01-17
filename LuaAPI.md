@@ -1,5 +1,5 @@
 # Description
-The Lua class is used to interact with Lua from GDScript.  
+The LuaAPI class is used to interact with Lua from GDScript.  
 This class provides the methods to execute Lua code; to call Lua functions from GDScript; to read and write the value of global Lua variables; to create a Lua constructor for a GDScript class and more.
 
 # Methods
@@ -23,7 +23,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	#All libraries are available. Use the OS and IO libraries at your own risk.
 	lua.bind_libs(["base", "table", "string"])
 ```
@@ -48,7 +48,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.do_file("user://file.lua")
 	#Call the "test" Lua function with "Val1", 2 and true as arguments.
 	lua.call_function("test", ["Val1", 2, true]) 
@@ -74,7 +74,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.do_file("user://luaFile.lua")
 ```
 
@@ -96,7 +96,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.do_string("for i=1,10,1 do print('Hello lua!') end")
 ```
 
@@ -130,7 +130,7 @@ class Player:
 var player2: Player
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.expose_constructor(Player, "Player")
 	lua.do_string("player = Player() player.move_forward() print(player.pos.x)")
 	var player = lua.pull_variant("player")
@@ -161,7 +161,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.do_file("user://file.lua")
 	#Assuming the code in file.lua defined a Lua function with the name "test", the following statement should print("yes").
 	if(lua_function_exists("test")):
@@ -188,7 +188,7 @@ extends Node2D
 var lua: Lua
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.expose_constructor(Player, "Player")
 	lua.do_string("myNumber = 13")
 	#Read the value of myNumber
@@ -216,7 +216,7 @@ var lua: Lua
 var test = "Hello lua!"
 
 func _ready():
-	lua = Lua.new()
+	lua = LuaAPI.new()
 	lua.push_variant(test, "str")
 	lua.do_string("print(str)")
 ```
